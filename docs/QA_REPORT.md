@@ -31,7 +31,7 @@
   заголовков событий присутствуют в обеих ветках.
 - Синтетическая сборка карты на фикстуре с фактическими ID 1.20:
   `build_from_vanilla.py` exit 0 (bulk SOV→RUS, SPR→SPA, split Саара и Северного
-  Шлезвига, все transfer), `verify --map` OK, локализация `STATE_900/901`
+  Шлезвига, все transfer), `verify --map` OK, локализация `STATE_9000/9001`
   пишется (генератором) в обе ветки.
 - Pack/unpack roundtrip: `make_pack.py` → `pack/OperationPostern.pack.txt`
   (текст + бинарники base64) → `unpack.py` в чистую папку → `verify.py` OK,

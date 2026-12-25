@@ -24,7 +24,7 @@ version="1.0.1"
 
 ## 1.0.1 (S13)
 
-- Военные цели: ирредентные фокусы GER (Саар 900, Эльзас 28, Данциг 85, Верхняя Силезия 67, Мемель 188, Сев. Шлезвиг 901) выдают create_wargoal take_state_focus; аншлюс — annex_everything (таблица WARGAL_BY_FOCUS в genlib.py).
+- Военные цели: ирредентные фокусы GER (Саар 9000, Эльзас 28, Данциг 85, Верхняя Силезия 67, Мемель 188, Сев. Шлезвиг 9001) выдают create_wargoal take_state_focus; аншлюс — annex_everything (таблица WARGAL_BY_FOCUS в genlib.py).
 - Авиация: стартовые авиакрылья 26 стран (GER — по канону без ВВС), файлы legacy + BBA через set_air_oob.
 - Флот: стартовые флотилии 11 прибрежных столиц (ENG — полная эскадра), формат ship_hull_* 1.20; порты FRA/ITA/RUS требуют province id на живой игре.
 
@@ -35,7 +35,7 @@ version="1.0.1"
 - Фокусы S4–S10: 1 370 по всем 29 странам (квоты Библии §8, включая DAN 24).
 - События: 331 в неймспейсах postern_<страна> (реакции соседей, пульс 1938/1940, мир «Постерн»).
 - Решения: 184; идеи OP_*: 138 (123 + 15); персонажи: 168 (127 + 41, все рекрутируются).
-- Карта: build_from_vanilla выдаёт локализацию STATE_900/901; фикстура 1.20 OK.
+- Карта: build_from_vanilla выдаёт локализацию STATE_9000/9001; фикстура 1.20 OK.
 - Пакет: один файл pack/OperationPostern.pack.txt (текст + бинарники base64).
 
 ## 0.3.0-s3 — 2026-12-24
@@ -76,7 +76,7 @@ version="1.0.1"
   `descriptor.mod` с `supported_version="1.20.*"` (без `replace_path`).
 - `tools/build_from_vanilla.py` + `tools/state_overrides.json`: генерация
   ваниль-зависимых файлов штатов из установленной игры 1.20 (transfer/split,
-  новые штаты id >= 900, деление VP/построек/ресурсов/manpower, отчёт).
+  новые штаты (id 9000/9001), деление VP/построек/ресурсов/manpower, отчёт).
 - `tools/verify.py`: валидатор (id, ссылки фокусов/идей/событий, штаты и
   провинции, локализация ru/en + BOM, флаги, `--map`).
 - `tools/unpack.py`, `tools/make_pack.py`, `tools/install.sh`, `tools/install.bat`.
@@ -13458,7 +13458,7 @@ focus_tree = {
 			create_wargoal = {
 				target = FRA
 				type = take_state_focus
-				generator = { 900 }
+				generator = { 9000 }
 			}
 		}
 	}
@@ -13623,7 +13623,7 @@ focus_tree = {
 			create_wargoal = {
 				target = DEN
 				type = take_state_focus
-				generator = { 901 }
+				generator = { 9001 }
 			}
 		}
 	}

@@ -61,7 +61,8 @@
       ],
       "notes": "Saar provinces carved out of Moselland (42) into a new French-administered state. GER core deliberately retained on the new state (revanchism object, Prompt 2 section 4.1). If province resolution pulls the whole state, narrow province_ids from the build report.",
       "new_state_name_en": "Saar Basin",
-      "new_state_name_ru": "Саарский бассейн"
+      "new_state_name_ru": "Саарский бассейн",
+      "new_id": 9000
     },
     {
       "action": "split",
@@ -88,7 +89,8 @@
       ],
       "notes": "Northern Schleswig carved out of Holstein (58) to Denmark. Flensburg intentionally excluded (stays German).",
       "new_state_name_en": "Northern Schleswig",
-      "new_state_name_ru": "Северный Шлезвиг"
+      "new_state_name_ru": "Северный Шлезвиг",
+      "new_id": 9001
     },
     {
       "action": "transfer",

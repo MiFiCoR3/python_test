@@ -256,14 +256,14 @@ def _pad_branch(tag, anchor_id, needed, x=14):
 
 # Focus-id -> (target_tag, [state ids] or "annex_everything") wargoals granted on
 # completion. Only canonical vanilla 1.20 state ids confirmed in S3 research are
-# used (plus our generated states 900 Saar / 901 Northern Schleswig).
+# used (plus our generated states 9000 Saar / 9001 Northern Schleswig).
 WARGAL_BY_FOCUS = {
-    "OP_GER_saar_return": ("FRA", [900]),
+    "OP_GER_saar_return": ("FRA", [9000]),
     "OP_GER_alsace_return": ("FRA", [28]),
     "OP_GER_danzig_return": ("DAN", [85]),
     "OP_GER_upper_silesia_return": ("POL", [67]),
     "OP_GER_memel_return": ("LIT", [188]),
-    "OP_GER_north_schleswig_return": ("DEN", [901]),
+    "OP_GER_north_schleswig_return": ("DEN", [9001]),
     "OP_GER_anschluss_completed": ("AUS", "annex_everything"),
 }
 

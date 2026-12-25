@@ -4,7 +4,7 @@
 The mod must NOT guess province lists: every changed history/states file is
 copied from the installed game (same filename, same state id) and patched
 according to tools/state_overrides.json.  Split states receive a fresh
-free id (>= 900) and the name STATE_<id>; their province list, manpower,
+pinned free ids (9000/9001) and the name STATE_<id>; their province list, manpower,
 victory points, resources and province-bound buildings are partitioned
 from the parent state.  Strategic regions are never edited (provinces do
 not move), they are only read and reported.
@@ -263,10 +263,17 @@ def load_strategic_regions(game):
 class StateRecord:
     def __init__(self, filename, nodes, state_names):
         self.filename = filename
-        self.nodes = nodes
-        self.id = int(get_first(nodes, "id", 0) or 0)
+        # Real vanilla files wrap everything in a single `state = { ... }` block;
+        # synthetic fixtures may omit the wrapper. Normalise to unwrapped nodes
+        # and remember to re-wrap on write.
+        self.wrapped = (
+            len(nodes) == 1 and nodes[0][0] == "state" and isinstance(nodes[0][1], list)
+        )
+        self.nodes = nodes[0][1] if self.wrapped else nodes
+        self.id = int(get_first(self.nodes, "id", 0) or 0)
         self.name_en = state_names.get(self.id, "")
-        self.provinces = bare_ints(get_first(nodes, "provinces", []) if isinstance(get_first(nodes, "provinces", []), list) else [])
+        _provs = get_first(self.nodes, "provinces", [])
+        self.provinces = bare_ints(_provs if isinstance(_provs, list) else [])
 
     def history(self):
         blocks = get_blocks(self.nodes, "history")
@@ -364,10 +371,12 @@ class Context:
         self.report_rows = []
         self.new_state_loc = {}  # new state id -> (en_name, ru_name) for localisation files
 
-    def write_state(self, filename, nodes):
+    def write_state(self, filename, nodes, wrapped=False):
         if self.dry_run:
             return
         self.mod_states_dir.mkdir(parents=True, exist_ok=True)
+        if wrapped:
+            nodes = [("state", nodes)]
         (self.mod_states_dir / filename).write_text(serialize(nodes), encoding="utf-8")
         self.changed_files.append(filename)
 
@@ -393,7 +402,7 @@ def do_transfer(ctx, entry, record, owner, cores, remove_cores):
             if c not in final_cores:
                 final_cores.append(c)
     set_cores(hist, final_cores)
-    ctx.write_state(record.filename, record.nodes)
+    ctx.write_state(record.filename, record.nodes, record.wrapped)
     ctx.report_rows.append({
         "action": "transfer", "state": f"{record.id} ({record.name_en})",
         "provinces": f"whole state ({len(record.provinces)} provinces, unchanged)",
@@ -464,11 +473,12 @@ def do_split(ctx, entry, record, selected, new_owner, new_cores, old_owner, old_
         new_filename = f"{new_id} - {base_name} ({suffix}).txt"
         suffix += 1
     ctx.existing_filenames.add(new_filename)
-    ctx.write_state(record.filename, record.nodes)
-    ctx.write_state(new_filename, new_nodes)
+    ctx.write_state(record.filename, record.nodes, record.wrapped)
+    ctx.write_state(new_filename, new_nodes, record.wrapped)
     ctx.provinces_moved += len(selected)
     new_record = StateRecord(new_filename, new_nodes, {})
     new_record.name_en = record.name_en
+    new_record.wrapped = record.wrapped
     ctx.report_rows.append({
         "action": "split", "state": f"{record.id} ({record.name_en})",
         "provinces": f"{total} -> {len(remaining)} kept / {len(selected)} moved: {sorted(selected)}",
@@ -567,7 +577,7 @@ def process_entry(ctx, idx, entry, states, prov_names):
                 if claims:
                     kept = [(k, v) for k, v in hist if k != "add_claim_of"]
                     hist[:] = kept + [("add_claim_of", core_map.get(str(c).upper(), c)) for c in claims]
-                ctx.write_state(rec.filename, rec.nodes)
+                ctx.write_state(rec.filename, rec.nodes, rec.wrapped)
                 count += 1
                 moved_provinces += len(rec.provinces)
             ctx.report_rows.append({

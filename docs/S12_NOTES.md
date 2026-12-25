@@ -16,7 +16,7 @@ python tools/unpack.py pack/OperationPostern.pack.txt --dest .
 
 1. Распаковать pack в папку с репозиторием.
 2. Одна команда (генерирует `history/states/` из ванили и локализацию
-   `STATE_900/901`):
+   `STATE_9000/9001`):
    `python tools/build_from_vanilla.py --game "<HoI4>" --mod OperationPostern --report build_report.md`
 3. Скопировать `OperationPostern/` и `OperationPostern.mod` в
    `Documents/Paradox Interactive/Hearts of Iron IV/mod/`, включить мод,

@@ -2,9 +2,9 @@
 
 ## Военные цели
 `WARGAL_BY_FOCUS` в `tools/genlib.py` (применяется в `write_tree`):
-OP_GER_saar_return→FRA{900}, alsace_return→FRA{28}, danzig_return→DAN{85},
+OP_GER_saar_return→FRA{9000}, alsace_return→FRA{28}, danzig_return→DAN{85},
 upper_silesia_return→POL{67}, memel_return→LIT{188},
-north_schleswig_return→DEN{901} (take_state_focus), anschluss_completed→AUS
+north_schleswig_return→DEN{9001} (take_state_focus), anschluss_completed→AUS
 (annex_everything). Синтаксис сверен с вики Effects/create_wargoal.
 Прочим странам wargoals не выданы: id штатов не подтверждены в песочнице.
 

@@ -1045,7 +1045,7 @@ focus_tree = {
 			create_wargoal = {
 				target = FRA
 				type = take_state_focus
-				generator = { 900 }
+				generator = { 9000 }
 			}
 		}
 	}
@@ -1210,7 +1210,7 @@ focus_tree = {
 			create_wargoal = {
 				target = DEN
 				type = take_state_focus
-				generator = { 901 }
+				generator = { 9001 }
 			}
 		}
 	}
