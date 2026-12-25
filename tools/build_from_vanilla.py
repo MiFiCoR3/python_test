@@ -501,6 +501,9 @@ def process_entry(ctx, idx, entry, states, prov_names):
     try:
         if action == "transfer":
             matches = resolve_match(entry.get("match", {}), states)
+            if not matches and entry.get("optional"):
+                ctx.report_rows.append({"action": action + " (skipped, optional)", "state": "-", "provinces": "-", "new_state": "-", "owner": "-", "cores": "-", "notes": notes})
+                return None
             if len(matches) != 1:
                 ctx.errors.append({"notes": notes, "error": f"entry {idx}: transfer match resolved to {len(matches)} states: {candidate_summary(matches)}"})
                 return None
@@ -511,6 +514,9 @@ def process_entry(ctx, idx, entry, states, prov_names):
 
         if action == "split":
             matches = resolve_match(entry.get("match", {}), states)
+            if not matches and entry.get("optional"):
+                ctx.report_rows.append({"action": action + " (skipped, optional)", "state": "-", "provinces": "-", "new_state": "-", "owner": "-", "cores": "-", "notes": notes})
+                return None
             if len(matches) != 1:
                 ctx.errors.append({"notes": notes, "error": f"entry {idx}: split match resolved to {len(matches)} states: {candidate_summary(matches)}"})
                 return None

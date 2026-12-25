@@ -163,7 +163,7 @@
     {
       "action": "transfer",
       "match": {
-        "id": 91
+        "state_name_contains": "lw"
       },
       "owner": "RUS",
       "cores": [
@@ -172,12 +172,15 @@
       "remove_cores": [
         "POL"
       ],
-      "notes": "Lwow (91): eastern Galicia component to Russia."
+      "notes": "Lwow (eastern Galicia) to Russia. Matched by NAME, not id: id differs across versions (91 in 1.20 lists, 90 in the 1.19-era map), Krakow/Tarnopol sit next door."
     },
     {
       "action": "transfer",
       "match": {
-        "id": 89
+        "state_names_any": [
+          "Stanisławów",
+          "Stanislawow"
+        ]
       },
       "owner": "RUS",
       "cores": [
@@ -186,7 +189,8 @@
       "remove_cores": [
         "POL"
       ],
-      "notes": "Stanislawow (89): eastern Galicia component to Russia."
+      "notes": "Stanislawow (eastern Galicia) to Russia if the state exists; absent in some versions (merged into Lwow/Tarnopol), then skipped. Never match by id: 89 is Krakow in those versions.",
+      "optional": true
     },
     {
       "action": "transfer",
