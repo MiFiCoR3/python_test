@@ -1,0 +1,52 @@
+# Operation Postern (S3) starting history for HUN.
+# Characters are recruited before set_politics (engine requirement).
+capital = 43
+oob = "HUN_1936"
+
+recruit_character = HUN_miklos_horthy
+recruit_character = HUN_gyula_gombos
+recruit_character = HUN_istvan_bethlen
+recruit_character = HUN_maria_teleki
+recruit_character = HUN_istvan_uzonyi
+recruit_character = HUN_ilona_szabo
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.3.31"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 15
+	communism = 5
+	fascism = 20
+	neutrality = 60
+}
+add_ideas = {
+	limited_conscription
+	early_economy
+	limited_exports
+	OP_HUN_trianon_revision
+	OP_HUN_horthy_stability
+	OP_HUN_gombos_discipline
+	OP_HUN_lost_counties_grief
+}
+set_research_slots = 3
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.40
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "HUN_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "HUN_1936_air_legacy"
+}

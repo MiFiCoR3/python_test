@@ -1,0 +1,150 @@
+# Operation Postern (S3) land OOB for ENG.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "ENG Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18. ENG Infantry Division"
+		location = 6103
+		division_template = "ENG Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+}

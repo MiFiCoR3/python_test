@@ -1,0 +1,50 @@
+# Operation Postern (S3) starting history for SWI.
+# Characters are recruited before set_politics (engine requirement).
+capital = 3
+oob = "SWI_1936"
+
+recruit_character = SWI_giuseppe_motta
+recruit_character = SWI_hermann_obrecht
+recruit_character = SWI_otto_graber
+recruit_character = SWI_rosa_guyer
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.10.27"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 78
+	communism = 14
+	fascism = 1
+	neutrality = 7
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_SWI_armed_neutrality_helvetia
+	OP_SWI_alpine_reduit_seed
+	OP_SWI_four_languages
+	OP_SWI_border_refugees
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.65
+set_war_support = 0.20
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "SWI_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "SWI_1936_air_legacy"
+}

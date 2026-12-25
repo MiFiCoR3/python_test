@@ -1,0 +1,522 @@
+# Operation Postern (S3) land OOB for RUS.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "RUS Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "RUS Cavalry Division"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "RUS Mountain Division"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "22. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "23. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "24. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "26. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "28. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "29. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "30. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "31. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "32. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "33. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "34. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "35. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "36. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "37. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "38. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "39. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "40. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "41. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "42. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "43. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "44. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "45. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "46. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "47. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "48. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "49. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "50. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "51. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "52. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "53. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "54. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "55. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "56. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "57. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "58. RUS Infantry Division"
+		location = 6380
+		division_template = "RUS Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "59. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "60. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "61. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "62. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "63. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "64. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "65. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "66. RUS Cavalry Division"
+		location = 6380
+		division_template = "RUS Cavalry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "67. RUS Mountain Division"
+		location = 6380
+		division_template = "RUS Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "68. RUS Mountain Division"
+		location = 6380
+		division_template = "RUS Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+}

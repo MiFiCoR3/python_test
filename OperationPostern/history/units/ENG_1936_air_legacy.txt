@@ -1,0 +1,11 @@
+# Operation Postern (S13) starting air wings for ENG (legacy variant).
+air_wings = {
+	126 = {
+		fighter_equipment_0 = { owner = "ENG" amount = 200 }
+		start_experience_factor = 0.3
+		tac_bomber_equipment_0 = { owner = "ENG" amount = 100 }
+		start_experience_factor = 0.3
+		naval_bomber_equipment_0 = { owner = "ENG" amount = 50 }
+		start_experience_factor = 0.3
+	}
+}

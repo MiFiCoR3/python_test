@@ -1,0 +1,94 @@
+# Operation Postern (S3) land OOB for POR.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "POR Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. POR Infantry Division"
+		location = 11805
+		division_template = "POR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

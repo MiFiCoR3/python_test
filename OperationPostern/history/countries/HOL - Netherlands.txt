@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for HOL.
+# Characters are recruited before set_politics (engine requirement).
+capital = 7
+oob = "HOL_1936"
+
+recruit_character = HOL_wilhelmina
+recruit_character = HOL_hendrikus_colijn
+recruit_character = HOL_pieter_vos
+recruit_character = HOL_maria_berg
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.4.26"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 75
+	communism = 12
+	fascism = 2
+	neutrality = 11
+}
+add_ideas = {
+	limited_conscription
+	early_economy
+	export_focus
+	OP_HOL_indies_link
+	OP_HOL_maastricht_exposed
+	OP_HOL_fortress_holland
+	OP_HOL_pillarised_calm
+}
+set_research_slots = 3
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.55
+set_war_support = 0.30
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "HOL_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "HOL_1936_air_legacy"
+}
+set_naval_oob = "HOL_1936_naval"

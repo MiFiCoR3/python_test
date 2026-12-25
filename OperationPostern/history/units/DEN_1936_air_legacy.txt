@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for DEN (legacy variant).
+air_wings = {
+	37 = {
+		fighter_equipment_0 = { owner = "DEN" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

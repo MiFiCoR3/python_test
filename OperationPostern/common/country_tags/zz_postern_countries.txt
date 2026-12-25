@@ -1,0 +1,4 @@
+# Operation Postern (S2): new country tags.
+# New files in common/country_tags/ are loaded additively and merged with the
+# vanilla 00_countries.txt, so no vanilla tag is ever dropped by this mod.
+DAN = "countries/Danzig.txt"

@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for LAT (legacy variant).
+air_wings = {
+	808 = {
+		fighter_equipment_0 = { owner = "LAT" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

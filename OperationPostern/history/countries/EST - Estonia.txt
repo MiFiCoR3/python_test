@@ -1,0 +1,52 @@
+# Operation Postern (S3) starting history for EST.
+# Characters are recruited before set_politics (engine requirement).
+capital = 812
+oob = "EST_1936"
+
+recruit_character = EST_konstantin_pats
+recruit_character = EST_kaarel_eenpalu
+recruit_character = EST_madis_kaasik
+recruit_character = EST_maria_tamm
+recruit_character = EST_anud_pajula
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1936.2.23"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 25
+	communism = 10
+	fascism = 15
+	neutrality = 50
+}
+add_ideas = {
+	limited_conscription
+	civilian_economy
+	export_focus
+	OP_EST_pats_calm
+	OP_EST_land_reform_state
+	OP_EST_moonzund_islands
+	OP_EST_setomaa_borderland
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.50
+set_war_support = 0.40
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "EST_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "EST_1936_air_legacy"
+}
+set_naval_oob = "EST_1936_naval"

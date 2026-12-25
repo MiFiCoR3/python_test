@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for AUS (legacy variant).
+air_wings = {
+	4 = {
+		fighter_equipment_0 = { owner = "AUS" amount = 50 }
+		start_experience_factor = 0.3
+	}
+}

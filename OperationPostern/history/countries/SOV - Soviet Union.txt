@@ -1,0 +1,16 @@
+# Operation Postern (S3) landless stub for SOV: its states are bulk-transferred
+# to the mod's main tag by tools/build_from_vanilla.py; this tag remains only
+# re-creatable. No army, no recruited characters.
+capital = 219
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	communism = 100
+}
+set_stability = 0.50
+set_war_support = 0.50

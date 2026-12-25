@@ -1,0 +1,9 @@
+# Operation Postern (S13) starting air wings for YUG (bba variant).
+air_wings = {
+	107 = {
+		small_plane_airframe_0 = { owner = "YUG" amount = 50 }
+		start_experience_factor = 0.3
+		small_plane_airframe_0 = { owner = "YUG" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

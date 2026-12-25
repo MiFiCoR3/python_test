@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for IRE.
+# Characters are recruited before set_politics (engine requirement).
+capital = 113
+oob = "IRE_1936"
+
+recruit_character = IRE_domhnall_ua_buachalla
+recruit_character = IRE_eamon_de_valera
+recruit_character = IRE_william_cosgrave
+recruit_character = IRE_siobhan_oconnor
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.1.24"
+	election_frequency = 72
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 90
+	communism = 3
+	fascism = 2
+	neutrality = 5
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_IRE_dominion_twilight
+	OP_IRE_neutrality_pledge
+	OP_IRE_northern_question
+	OP_IRE_gaelic_revival
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.30
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "IRE_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "IRE_1936_air_legacy"
+}
+set_naval_oob = "IRE_1936_naval"

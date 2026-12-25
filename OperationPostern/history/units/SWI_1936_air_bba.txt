@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for SWI (bba variant).
+air_wings = {
+	3 = {
+		small_plane_airframe_0 = { owner = "SWI" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

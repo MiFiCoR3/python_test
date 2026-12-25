@@ -1,0 +1,357 @@
+# Operation Postern (S3) land OOB for FRA.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "FRA Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "FRA Mountain Division"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "22. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "23. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "24. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "26. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "28. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "29. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "30. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "31. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "32. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "33. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "34. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "35. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "36. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "37. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "38. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "39. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "40. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "41. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "42. FRA Infantry Division"
+		location = 11506
+		division_template = "FRA Infantry Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "43. FRA Mountain Division"
+		location = 11506
+		division_template = "FRA Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "44. FRA Mountain Division"
+		location = 11506
+		division_template = "FRA Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "45. FRA Mountain Division"
+		location = 11506
+		division_template = "FRA Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "46. FRA Mountain Division"
+		location = 11506
+		division_template = "FRA Mountain Division"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.85
+	}
+}

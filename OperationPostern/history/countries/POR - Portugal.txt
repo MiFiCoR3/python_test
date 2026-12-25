@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for POR.
+# Characters are recruited before set_politics (engine requirement).
+capital = 112
+oob = "POR_1936"
+
+recruit_character = POR_oscar_carmona
+recruit_character = POR_antonio_salazar
+recruit_character = POR_bernardino_machado
+recruit_character = POR_ana_ribeiro
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.12.16"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 10
+	communism = 2
+	fascism = 13
+	neutrality = 75
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	closed_economy
+	OP_POR_estado_novo_order
+	OP_POR_atlantic_link
+	OP_POR_corporative_chambers
+	OP_POR_republican_exile
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.55
+set_war_support = 0.25
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "POR_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "POR_1936_air_legacy"
+}
+set_naval_oob = "POR_1936_naval"

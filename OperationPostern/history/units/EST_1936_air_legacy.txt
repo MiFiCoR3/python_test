@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for EST (legacy variant).
+air_wings = {
+	812 = {
+		fighter_equipment_0 = { owner = "EST" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

@@ -1,0 +1,29 @@
+# Operation Postern (S2): startup bookkeeping flags.
+# Later stages (events/focuses) test has_country_flag against these names.
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = {
+				set_country_flag = postern_ger_path_open
+			}
+			RUS = {
+				set_country_flag = postern_rus_cliques_initialized
+			}
+			FRA = {
+				set_country_flag = postern_fra_reaction_armed
+			}
+			ENG = {
+				set_country_flag = postern_eng_succession_pending
+			}
+			ITA = {
+				set_country_flag = postern_ita_theatre_open
+			}
+			POL = {
+				set_country_flag = postern_pol_pincers_open
+			}
+			DAN = {
+				set_country_flag = postern_dan_free_city
+			}
+		}
+	}
+}

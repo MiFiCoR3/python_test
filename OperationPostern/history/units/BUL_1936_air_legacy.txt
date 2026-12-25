@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for BUL (legacy variant).
+air_wings = {
+	48 = {
+		fighter_equipment_0 = { owner = "BUL" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

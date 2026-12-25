@@ -1,0 +1,57 @@
+# Operation Postern (S3) starting history for ITA.
+# Characters are recruited before set_politics (engine requirement).
+capital = 2
+oob = "ITA_1936"
+
+recruit_character = ITA_victor_emmanuel_iii
+recruit_character = ITA_benito_mussolini
+recruit_character = ITA_pietro_badoglio
+recruit_character = ITA_marco_ferretti
+recruit_character = ITA_giulia_romano
+recruit_character = ITA_emilio_de_bono_jr
+recruit_character = ITA_margherita_sarrocchi
+recruit_character = ITA_dino_grandi_jr
+
+set_politics = {
+	ruling_party = fascism
+	last_election = "1934.3.25"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 5
+	communism = 5
+	fascism = 80
+	neutrality = 10
+}
+add_ideas = {
+	limited_conscription
+	war_economy
+	limited_exports
+	OP_ITA_roman_destiny
+	OP_ITA_adriatic_claims
+	OP_ITA_autarky_drive
+	OP_ITA_royal_army_dualism
+}
+set_research_slots = 4
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	early_fighter = 1
+	early_bomber = 1
+}
+set_stability = 0.60
+set_war_support = 0.40
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "ITA_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "ITA_1936_air_legacy"
+}

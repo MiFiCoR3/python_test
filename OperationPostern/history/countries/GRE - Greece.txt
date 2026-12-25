@@ -1,0 +1,52 @@
+# Operation Postern (S3) starting history for GRE.
+# Characters are recruited before set_politics (engine requirement).
+capital = 47
+oob = "GRE_1936"
+
+recruit_character = GRE_george_ii
+recruit_character = GRE_ioannis_metaxas
+recruit_character = GRE_georgios_papandreou
+recruit_character = GRE_elena_karagianni
+recruit_character = GRE_georgios_kondilis_jr
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1936.1.26"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 30
+	communism = 10
+	fascism = 10
+	neutrality = 50
+}
+add_ideas = {
+	limited_conscription
+	civilian_economy
+	limited_exports
+	OP_GRE_venizelist_royalist_split
+	OP_GRE_aegean_watch
+	OP_GRE_refugee_greece
+	OP_GRE_thrace_question
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.35
+set_war_support = 0.35
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "GRE_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "GRE_1936_air_legacy"
+}
+set_naval_oob = "GRE_1936_naval"

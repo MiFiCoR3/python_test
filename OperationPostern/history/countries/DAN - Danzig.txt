@@ -1,0 +1,40 @@
+# Operation Postern (S3) starting history for DAN.
+# Characters are recruited before set_politics (engine requirement).
+capital = 85
+oob = "DAN_1936"
+
+recruit_character = DAN_erhard_von_maltzahn
+recruit_character = DAN_heinrich_siemens
+recruit_character = DAN_kurt_wolff
+recruit_character = DAN_anna_kowalska
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.11.6"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 55
+	communism = 8
+	fascism = 22
+	neutrality = 15
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	free_trade
+	OP_DAN_free_city_charter
+	OP_DAN_corridor_pressure
+	OP_DAN_port_burghers
+	OP_DAN_league_mandate
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.30

@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for BEL (bba variant).
+air_wings = {
+	6 = {
+		small_plane_airframe_0 = { owner = "BEL" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

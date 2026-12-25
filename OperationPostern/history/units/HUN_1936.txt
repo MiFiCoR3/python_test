@@ -1,0 +1,105 @@
+# Operation Postern (S3) land OOB for HUN.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "HUN Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "HUN Cavalry Division"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. HUN Infantry Division"
+		location = 9660
+		division_template = "HUN Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. HUN Cavalry Division"
+		location = 9660
+		division_template = "HUN Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. HUN Cavalry Division"
+		location = 9660
+		division_template = "HUN Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

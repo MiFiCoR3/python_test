@@ -1,0 +1,59 @@
+# Operation Postern (S3) starting history for RUS.
+# Characters are recruited before set_politics (engine requirement).
+capital = 219
+oob = "RUS_1936"
+
+recruit_character = RUS_alexei_ii
+recruit_character = RUS_sergei_volkov
+recruit_character = RUS_nikolai_romanovich
+recruit_character = RUS_veniamin
+recruit_character = RUS_pavel_korvin
+recruit_character = RUS_anna_morozova
+recruit_character = RUS_boris_glinka
+recruit_character = RUS_sofia_rurikova
+recruit_character = RUS_vladimir_bibikov
+recruit_character = RUS_dmitry_nebolsin
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.2.1"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 45
+	communism = 5
+	fascism = 5
+	neutrality = 45
+}
+add_ideas = {
+	extensive_conscription
+	early_economy
+	limited_exports
+	OP_RUS_constitutional_monarchy
+	OP_RUS_galician_annexation
+	OP_RUS_trans_siberian_lifeline
+	OP_RUS_straits_question
+}
+set_research_slots = 4
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	early_fighter = 1
+	early_bomber = 1
+}
+set_stability = 0.55
+set_war_support = 0.45
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "RUS_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "RUS_1936_air_legacy"
+}

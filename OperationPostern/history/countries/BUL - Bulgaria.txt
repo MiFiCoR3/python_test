@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for BUL.
+# Characters are recruited before set_politics (engine requirement).
+capital = 48
+oob = "BUL_1936"
+
+recruit_character = BUL_boris_iii
+recruit_character = BUL_andrey_toshev
+recruit_character = BUL_nikola_petkov
+recruit_character = BUL_rada_mileva
+recruit_character = BUL_georgi_kyoseivanov_jr
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.5.6"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 20
+	communism = 10
+	fascism = 15
+	neutrality = 55
+}
+add_ideas = {
+	limited_conscription
+	early_economy
+	limited_exports
+	OP_BUL_macedonian_revision
+	OP_BUL_army_monarchists
+	OP_BUL_agrarian_memory
+	OP_BUL_aegean_outlet_dream
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.40
+set_war_support = 0.35
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "BUL_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "BUL_1936_air_legacy"
+}

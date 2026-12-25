@@ -1,0 +1,231 @@
+# Operation Postern (S3) land OOB for POL.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "POL Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "POL Cavalry Division"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "22. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "23. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "24. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "25. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "26. POL Infantry Division"
+		location = 3544
+		division_template = "POL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "27. POL Cavalry Division"
+		location = 3544
+		division_template = "POL Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "28. POL Cavalry Division"
+		location = 3544
+		division_template = "POL Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

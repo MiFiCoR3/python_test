@@ -1,0 +1,119 @@
+# Operation Postern (S3) land OOB for GRE.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "GRE Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "GRE Mountain Division"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. GRE Infantry Division"
+		location = 4109
+		division_template = "GRE Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. GRE Mountain Division"
+		location = 4109
+		division_template = "GRE Mountain Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. GRE Mountain Division"
+		location = 4109
+		division_template = "GRE Mountain Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

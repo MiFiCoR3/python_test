@@ -1,0 +1,9 @@
+# Operation Postern (S13) starting air wings for SPA (legacy variant).
+air_wings = {
+	41 = {
+		fighter_equipment_0 = { owner = "SPA" amount = 100 }
+		start_experience_factor = 0.3
+		cas_equipment_0 = { owner = "SPA" amount = 50 }
+		start_experience_factor = 0.3
+	}
+}

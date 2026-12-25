@@ -1,0 +1,11 @@
+# Operation Postern (S13) starting air wings for RUS (legacy variant).
+air_wings = {
+	219 = {
+		fighter_equipment_0 = { owner = "RUS" amount = 200 }
+		start_experience_factor = 0.3
+		cas_equipment_0 = { owner = "RUS" amount = 100 }
+		start_experience_factor = 0.3
+		tac_bomber_equipment_0 = { owner = "RUS" amount = 100 }
+		start_experience_factor = 0.3
+	}
+}

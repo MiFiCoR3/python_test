@@ -1,0 +1,50 @@
+# Operation Postern (S3) starting history for BEL.
+# Characters are recruited before set_politics (engine requirement).
+capital = 6
+oob = "BEL_1936"
+
+recruit_character = BEL_leopold_iii
+recruit_character = BEL_paul_van_zeeland
+recruit_character = BEL_jean_bergmans
+recruit_character = BEL_marguerite_de_wilde
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1932.11.27"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 70
+	communism = 18
+	fascism = 4
+	neutrality = 8
+}
+add_ideas = {
+	limited_conscription
+	early_economy
+	limited_exports
+	OP_BEL_linguistic_truce
+	OP_BEL_meuse_line
+	OP_BEL_congo_asset
+	OP_BEL_neutrality_choice
+}
+set_research_slots = 3
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.50
+set_war_support = 0.30
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "BEL_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "BEL_1936_air_legacy"
+}

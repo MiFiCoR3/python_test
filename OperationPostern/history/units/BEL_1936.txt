@@ -1,0 +1,108 @@
+# Operation Postern (S3) land OOB for BEL.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "BEL Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. BEL Infantry Division"
+		location = 516
+		division_template = "BEL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

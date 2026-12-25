@@ -1,0 +1,94 @@
+# Operation Postern (S3) land OOB for HOL.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "HOL Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. HOL Infantry Division"
+		location = 391
+		division_template = "HOL Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

@@ -1,0 +1,52 @@
+# Operation Postern (S3) starting history for DEN.
+# Characters are recruited before set_politics (engine requirement).
+capital = 37
+oob = "DEN_1936"
+
+recruit_character = DEN_christian_x
+recruit_character = DEN_thorvald_stauning
+recruit_character = DEN_erik_scavenius
+recruit_character = DEN_astrid_holm
+recruit_character = DEN_thorvald_stauning_jr
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.10.22"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 72
+	communism = 8
+	fascism = 1
+	neutrality = 19
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_DEN_schleswig_mirror
+	OP_DEN_straits_guard
+	OP_DEN_agrarian_exports
+	OP_DEN_kanslergade_compromise
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.65
+set_war_support = 0.25
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "DEN_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "DEN_1936_air_legacy"
+}
+set_naval_oob = "DEN_1936_naval"

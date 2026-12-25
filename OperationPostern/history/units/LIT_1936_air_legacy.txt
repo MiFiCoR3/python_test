@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for LIT (legacy variant).
+air_wings = {
+	11 = {
+		fighter_equipment_0 = { owner = "LIT" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

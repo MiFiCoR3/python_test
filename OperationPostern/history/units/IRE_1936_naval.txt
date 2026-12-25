@@ -1,0 +1,21 @@
+# Operation Postern (S13) starting fleet for IRE.
+units = {
+	fleet = {
+		name = "IRE Fleet"
+		naval_base = 11293
+		task_force = {
+			name = "IRE Fleet"
+			location = 11293
+			ship = {
+				name = "IRE Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = IRE
+					}
+				}
+			}
+		}
+	}
+}

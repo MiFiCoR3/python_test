@@ -1,0 +1,41 @@
+# Operation Postern (S13) starting fleet for POR.
+units = {
+	fleet = {
+		name = "POR Fleet"
+		naval_base = 11805
+		task_force = {
+			name = "POR Fleet"
+			location = 11805
+			ship = {
+				name = "POR Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = POR
+					}
+				}
+			}
+			ship = {
+				name = "POR Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = POR
+					}
+				}
+			}
+			ship = {
+				name = "POR Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = POR
+					}
+				}
+			}
+		}
+	}
+}

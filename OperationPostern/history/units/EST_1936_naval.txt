@@ -1,0 +1,21 @@
+# Operation Postern (S13) starting fleet for EST.
+units = {
+	fleet = {
+		name = "EST Fleet"
+		naval_base = 3152
+		task_force = {
+			name = "EST Fleet"
+			location = 3152
+			ship = {
+				name = "EST Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = EST
+					}
+				}
+			}
+		}
+	}
+}

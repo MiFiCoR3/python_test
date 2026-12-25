@@ -1,0 +1,200 @@
+# Operation Postern (S3) land OOB for TUR.
+# Deployment is concentrated at the capital province in this skeleton;
+# redistribution to borders is done in the country stages with the map.
+division_template = {
+	name = "TUR Infantry Division"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 3 y = 1 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "TUR Cavalry Division"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "TUR Mountain Division"
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "1. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "2. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "3. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "4. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "5. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "6. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "7. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "8. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "9. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "10. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "11. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "12. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "13. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "14. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "15. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "16. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "17. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "18. TUR Infantry Division"
+		location = 11747
+		division_template = "TUR Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "19. TUR Cavalry Division"
+		location = 11747
+		division_template = "TUR Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "20. TUR Cavalry Division"
+		location = 11747
+		division_template = "TUR Cavalry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "21. TUR Mountain Division"
+		location = 11747
+		division_template = "TUR Mountain Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+	division = {
+		name = "22. TUR Mountain Division"
+		location = 11747
+		division_template = "TUR Mountain Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.85
+	}
+}

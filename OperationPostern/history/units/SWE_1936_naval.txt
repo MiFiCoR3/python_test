@@ -1,0 +1,81 @@
+# Operation Postern (S13) starting fleet for SWE.
+units = {
+	fleet = {
+		name = "SWE Fleet"
+		naval_base = 6050
+		task_force = {
+			name = "SWE Fleet"
+			location = 6050
+			ship = {
+				name = "SWE Heavy Cruiser 1"
+				definition = heavy_cruiser
+				equipment = {
+					ship_hull_cruiser_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Destroyer 3"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Destroyer 4"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+			ship = {
+				name = "SWE Submarine 2"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = SWE
+					}
+				}
+			}
+		}
+	}
+}

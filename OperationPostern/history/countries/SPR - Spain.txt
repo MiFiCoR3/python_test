@@ -1,0 +1,16 @@
+# Operation Postern (S3) landless stub for SPR: its states are bulk-transferred
+# to the mod's main tag by tools/build_from_vanilla.py; this tag remains only
+# re-creatable. No army, no recruited characters.
+capital = 41
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1936.2.16"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 100
+}
+set_stability = 0.50
+set_war_support = 0.50

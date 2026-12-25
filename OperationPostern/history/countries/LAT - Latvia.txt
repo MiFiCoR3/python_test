@@ -1,0 +1,52 @@
+# Operation Postern (S3) starting history for LAT.
+# Characters are recruited before set_politics (engine requirement).
+capital = 808
+oob = "LAT_1936"
+
+recruit_character = LAT_alberts_kviesis
+recruit_character = LAT_karlis_ulmanis
+recruit_character = LAT_margers_skuenieks
+recruit_character = LAT_elza_stura
+recruit_character = LAT_fridis_ozols
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.5.15"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 25
+	communism = 10
+	fascism = 10
+	neutrality = 55
+}
+add_ideas = {
+	limited_conscription
+	civilian_economy
+	export_focus
+	OP_LAT_ulmanis_order
+	OP_LAT_riga_transit
+	OP_LAT_border_with_russia
+	OP_LAT_german_minority
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.35
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "LAT_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "LAT_1936_air_legacy"
+}
+set_naval_oob = "LAT_1936_naval"

@@ -1,0 +1,58 @@
+# Operation Postern (S3) starting history for ENG.
+# Characters are recruited before set_politics (engine requirement).
+capital = 126
+oob = "ENG_1936"
+
+recruit_character = ENG_george_v
+recruit_character = ENG_stanley_baldwin
+recruit_character = ENG_edward_viii
+recruit_character = ENG_archibald_reed
+recruit_character = ENG_eleanor_ashford
+recruit_character = ENG_agnes_bridgman
+recruit_character = ENG_graham_pollitt
+recruit_character = ENG_walter_monckton_jr
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1935.11.14"
+	election_frequency = 60
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 85
+	communism = 10
+	fascism = 1
+	neutrality = 4
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	free_trade
+	OP_ENG_imperial_preparedness
+	OP_ENG_imperial_overstretch
+	OP_ENG_city_financial_clout
+	OP_ENG_dominion_compact
+}
+set_research_slots = 4
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	basic_train = 1
+	early_fighter = 1
+	early_bomber = 1
+}
+set_stability = 0.65
+set_war_support = 0.35
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "ENG_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "ENG_1936_air_legacy"
+}
+set_naval_oob = "ENG_1936_naval"

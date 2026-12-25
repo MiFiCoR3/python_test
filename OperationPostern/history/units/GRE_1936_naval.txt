@@ -1,0 +1,61 @@
+# Operation Postern (S13) starting fleet for GRE.
+units = {
+	fleet = {
+		name = "GRE Fleet"
+		naval_base = 4109
+		task_force = {
+			name = "GRE Fleet"
+			location = 4109
+			ship = {
+				name = "GRE Light Cruiser 1"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = GRE
+					}
+				}
+			}
+			ship = {
+				name = "GRE Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = GRE
+					}
+				}
+			}
+			ship = {
+				name = "GRE Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = GRE
+					}
+				}
+			}
+			ship = {
+				name = "GRE Destroyer 3"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = GRE
+					}
+				}
+			}
+			ship = {
+				name = "GRE Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = GRE
+					}
+				}
+			}
+		}
+	}
+}

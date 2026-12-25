@@ -1,0 +1,51 @@
+# Operation Postern (S13) starting fleet for HOL.
+units = {
+	fleet = {
+		name = "HOL Fleet"
+		naval_base = 391
+		task_force = {
+			name = "HOL Fleet"
+			location = 391
+			ship = {
+				name = "HOL Light Cruiser 1"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = HOL
+					}
+				}
+			}
+			ship = {
+				name = "HOL Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = HOL
+					}
+				}
+			}
+			ship = {
+				name = "HOL Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = HOL
+					}
+				}
+			}
+			ship = {
+				name = "HOL Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = HOL
+					}
+				}
+			}
+		}
+	}
+}

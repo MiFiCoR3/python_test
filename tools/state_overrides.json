@@ -1,0 +1,218 @@
+{
+  "version": 2,
+  "game_version": "1.20.*",
+  "notes": "Selectors resolved against installed vanilla 1.20 by tools/build_from_vanilla.py. State ids below cross-checked against the 1.20.1 state list (1=Alsace-Lorraine is 28, Moselland 42, Holstein 58, Upper Silesia 67, Bessarabia 78, Bucovina 80, Danzig 85, Poznan 86, Stanislawow 89, Lwow 91, Memel 188, Gdynia 807). Actions: bulk_transfer (every state of from_owner), transfer (whole state), split (carve provinces into a NEW state id>=900; parent keeps vanilla filename). Colonies need no overrides: in vanilla 1936 they already sit with the mandate holders of the canon (Tanganyika ENG, South West Africa SAF, Kamerun/Togoland FRA, New Guinea AUS, Pacific JAP, Samoa NZL); see docs/MAP_CHANGES.md. Eupen-Malmedy provinces are already inside Belgian Wallonia (34), Poznan (86) and Gdynia/West Prussia (807) are already Polish, Memel (188) is already Lithuanian and Hlucin is already inside Czechoslovak Sudeten Silesia (74) in vanilla; those entries below are explicit no-op transfers that pin owner/cores in the mod.",
+  "mod_tags": [
+    "DAN"
+  ],
+  "states": [
+    {
+      "action": "bulk_transfer",
+      "from_owner": "SOV",
+      "to_owner": "RUS",
+      "core_map": {
+        "SOV": "RUS"
+      },
+      "notes": "Main Russia tag of this mod is RUS (Prompt 2). Every vanilla SOV state becomes RUS; the SOV tag remains only as a landless stub history (S3)."
+    },
+    {
+      "action": "bulk_transfer",
+      "from_owner": "SPR",
+      "to_owner": "SPA",
+      "core_map": {
+        "SPR": "SPA"
+      },
+      "notes": "Main Spain tag of this mod is SPA. Every vanilla SPR state becomes SPA; SPR remains only as a landless stub history (S3)."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 28
+      },
+      "owner": "FRA",
+      "cores": [
+        "FRA"
+      ],
+      "remove_cores": [
+        "GER"
+      ],
+      "notes": "Alsace-Lorraine (28) stays French; German core removed if present. German revanchism is by focus claim only."
+    },
+    {
+      "action": "split",
+      "match": {
+        "id": 42
+      },
+      "province_names_contains": [
+        "Saarbrücken",
+        "Saarlouis",
+        "Neunkirchen",
+        "Homburg",
+        "Völklingen",
+        "Voelklingen",
+        "Saar"
+      ],
+      "new_owner": "FRA",
+      "new_cores": [
+        "GER"
+      ],
+      "old_cores": [
+        "GER"
+      ],
+      "notes": "Saar provinces carved out of Moselland (42) into a new French-administered state. GER core deliberately retained on the new state (revanchism object, Prompt 2 section 4.1). If province resolution pulls the whole state, narrow province_ids from the build report.",
+      "new_state_name_en": "Saar Basin",
+      "new_state_name_ru": "Саарский бассейн"
+    },
+    {
+      "action": "split",
+      "match": {
+        "id": 58
+      },
+      "province_names_contains": [
+        "Aabenraa",
+        "Apenrade",
+        "Hadersleben",
+        "Haderslev",
+        "Tondern",
+        "Tønder",
+        "Sønderborg",
+        "Sonderburg",
+        "Gravenstein"
+      ],
+      "new_owner": "DEN",
+      "new_cores": [
+        "DEN"
+      ],
+      "old_cores": [
+        "GER"
+      ],
+      "notes": "Northern Schleswig carved out of Holstein (58) to Denmark. Flensburg intentionally excluded (stays German).",
+      "new_state_name_en": "Northern Schleswig",
+      "new_state_name_ru": "Северный Шлезвиг"
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 188
+      },
+      "owner": "LIT",
+      "cores": [
+        "LIT"
+      ],
+      "remove_cores": [
+        "GER"
+      ],
+      "notes": "Memel (188): already Lithuanian in vanilla; pinned explicitly."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 86
+      },
+      "owner": "POL",
+      "cores": [
+        "POL"
+      ],
+      "remove_cores": [
+        "GER"
+      ],
+      "notes": "Poznan (86): already Polish in vanilla; pinned explicitly."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 807
+      },
+      "owner": "POL",
+      "cores": [
+        "POL"
+      ],
+      "remove_cores": [
+        "GER"
+      ],
+      "notes": "Gdynia / West Prussia (807): already Polish in vanilla; pinned explicitly. East Prussia remains German."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 67
+      },
+      "owner": "POL",
+      "cores": [
+        "POL"
+      ],
+      "remove_cores": [
+        "GER"
+      ],
+      "notes": "Upper Silesia (67) to Poland. Lower Silesia (66) stays German; Polish Katowice/Silesian Voivodeship states unchanged."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 85
+      },
+      "owner": "DAN",
+      "cores": [
+        "GER",
+        "POL"
+      ],
+      "notes": "Danzig (85) to the Free City tag DAN (created S2), cores GER+POL per Prompt 2 section 4.1."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 91
+      },
+      "owner": "RUS",
+      "cores": [
+        "RUS"
+      ],
+      "remove_cores": [
+        "POL"
+      ],
+      "notes": "Lwow (91): eastern Galicia component to Russia."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 89
+      },
+      "owner": "RUS",
+      "cores": [
+        "RUS"
+      ],
+      "remove_cores": [
+        "POL"
+      ],
+      "notes": "Stanislawow (89): eastern Galicia component to Russia."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 80
+      },
+      "owner": "RUS",
+      "cores": [
+        "RUS"
+      ],
+      "remove_cores": [
+        "ROM"
+      ],
+      "notes": "Bucovina (80) to Russia (whole vanilla state)."
+    },
+    {
+      "action": "transfer",
+      "match": {
+        "id": 78
+      },
+      "owner": "RUS",
+      "cores": [
+        "RUS"
+      ],
+      "remove_cores": [
+        "ROM"
+      ],
+      "notes": "Bessarabia (78) to Russia (whole vanilla state)."
+    }
+  ]
+}

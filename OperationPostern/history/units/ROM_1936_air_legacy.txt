@@ -1,0 +1,9 @@
+# Operation Postern (S13) starting air wings for ROM (legacy variant).
+air_wings = {
+	46 = {
+		fighter_equipment_0 = { owner = "ROM" amount = 100 }
+		start_experience_factor = 0.3
+		cas_equipment_0 = { owner = "ROM" amount = 50 }
+		start_experience_factor = 0.3
+	}
+}

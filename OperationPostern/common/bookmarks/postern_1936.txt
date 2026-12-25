@@ -1,0 +1,101 @@
+# Operation Postern (S3) bookmark: 1936 scenario with this mod's country set.
+bookmarks = {
+	bookmark = {
+		name = postern_1936
+		desc = postern_1936_desc
+		date = 1936.1.1.12
+		picture = GFX_select_date_1936
+		default = yes
+		default_country = GER
+		effect = {
+			randomize_weather = yes
+		}
+		GER = {
+			history = GER_postern_desc
+		}
+		RUS = {
+			history = RUS_postern_desc
+		}
+		FRA = {
+			history = FRA_postern_desc
+		}
+		ENG = {
+			history = ENG_postern_desc
+		}
+		ITA = {
+			history = ITA_postern_desc
+		}
+		POL = {
+			history = POL_postern_desc
+		}
+		CZE = {
+			history = CZE_postern_desc
+		}
+		AUS = {
+			history = AUS_postern_desc
+		}
+		HUN = {
+			history = HUN_postern_desc
+		}
+		ROM = {
+			history = ROM_postern_desc
+		}
+		YUG = {
+			history = YUG_postern_desc
+		}
+		BUL = {
+			history = BUL_postern_desc
+		}
+		GRE = {
+			history = GRE_postern_desc
+		}
+		TUR = {
+			history = TUR_postern_desc
+		}
+		SPA = {
+			history = SPA_postern_desc
+		}
+		FIN = {
+			history = FIN_postern_desc
+		}
+		LIT = {
+			history = LIT_postern_desc
+		}
+		LAT = {
+			history = LAT_postern_desc
+		}
+		EST = {
+			history = EST_postern_desc
+		}
+		SWE = {
+			history = SWE_postern_desc
+		}
+		NOR = {
+			history = NOR_postern_desc
+		}
+		DEN = {
+			history = DEN_postern_desc
+		}
+		HOL = {
+			history = HOL_postern_desc
+		}
+		BEL = {
+			history = BEL_postern_desc
+		}
+		SWI = {
+			history = SWI_postern_desc
+		}
+		POR = {
+			history = POR_postern_desc
+		}
+		IRE = {
+			history = IRE_postern_desc
+		}
+		ALB = {
+			history = ALB_postern_desc
+		}
+		DAN = {
+			history = DAN_postern_desc
+		}
+	}
+}

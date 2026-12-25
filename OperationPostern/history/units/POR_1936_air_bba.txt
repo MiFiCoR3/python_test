@@ -1,0 +1,7 @@
+# Operation Postern (S13) starting air wings for POR (bba variant).
+air_wings = {
+	112 = {
+		small_plane_airframe_0 = { owner = "POR" amount = 25 }
+		start_experience_factor = 0.3
+	}
+}

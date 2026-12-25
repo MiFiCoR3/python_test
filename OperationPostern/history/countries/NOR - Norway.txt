@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for NOR.
+# Characters are recruited before set_politics (engine requirement).
+capital = 110
+oob = "NOR_1936"
+
+recruit_character = NOR_haakon_vii
+recruit_character = NOR_johan_nygaardsvold
+recruit_character = NOR_olav_sunde
+recruit_character = NOR_inger_alnes
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.10.16"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 68
+	communism = 12
+	fascism = 2
+	neutrality = 18
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_NOR_narvik_ore
+	OP_NOR_coastal_defence
+	OP_NOR_crisis_settlement
+	OP_NOR_corporatist_temptation
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.60
+set_war_support = 0.25
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "NOR_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "NOR_1936_air_legacy"
+}
+set_naval_oob = "NOR_1936_naval"

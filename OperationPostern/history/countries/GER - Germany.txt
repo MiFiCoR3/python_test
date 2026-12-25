@@ -1,0 +1,47 @@
+# Operation Postern (S3) starting history for GER.
+# Characters are recruited before set_politics (engine requirement).
+capital = 64
+oob = "GER_1936"
+
+recruit_character = GER_wilhelm_iii
+recruit_character = GER_ludwig_von_arnim
+recruit_character = GER_anselm_rauch
+recruit_character = GER_gustav_von_altmann
+recruit_character = GER_kurt_fischer
+recruit_character = GER_otto_geissler
+recruit_character = GER_gerhard_lenz
+recruit_character = GER_clara_weber
+recruit_character = GER_klaus_dornberg
+recruit_character = GER_burkhard_von_moltke
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1934.1.15"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 55
+	communism = 10
+	fascism = 25
+	neutrality = 10
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_GER_constitutional_order
+	OP_GER_reparations_burden
+	OP_GER_army_limit_100k
+	OP_GER_no_military_aviation
+	OP_GER_rhineland_demilitarized
+}
+set_research_slots = 4
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.35

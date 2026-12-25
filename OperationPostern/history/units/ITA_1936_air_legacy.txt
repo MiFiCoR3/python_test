@@ -1,0 +1,11 @@
+# Operation Postern (S13) starting air wings for ITA (legacy variant).
+air_wings = {
+	2 = {
+		fighter_equipment_0 = { owner = "ITA" amount = 150 }
+		start_experience_factor = 0.3
+		cas_equipment_0 = { owner = "ITA" amount = 100 }
+		start_experience_factor = 0.3
+		tac_bomber_equipment_0 = { owner = "ITA" amount = 50 }
+		start_experience_factor = 0.3
+	}
+}

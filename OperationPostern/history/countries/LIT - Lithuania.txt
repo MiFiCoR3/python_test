@@ -1,0 +1,51 @@
+# Operation Postern (S3) starting history for LIT.
+# Characters are recruited before set_politics (engine requirement).
+capital = 11
+oob = "LIT_1936"
+
+recruit_character = LIT_antanas_smetona
+recruit_character = LIT_juozas_tubelis
+recruit_character = LIT_augustinas_voldemaras
+recruit_character = LIT_ona_jankauskiene
+recruit_character = LIT_vincas_mickevicius
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1936.6.14"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	democratic = 15
+	communism = 5
+	fascism = 15
+	neutrality = 65
+}
+add_ideas = {
+	limited_conscription
+	civilian_economy
+	limited_exports
+	OP_LIT_vilnius_grievance
+	OP_LIT_klaipeda_port
+	OP_LIT_national_camp
+	OP_LIT_agrarian_reform
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+set_stability = 0.45
+set_war_support = 0.35
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "LIT_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "LIT_1936_air_legacy"
+}

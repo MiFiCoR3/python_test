@@ -1,0 +1,71 @@
+# Operation Postern (S13) starting fleet for DEN.
+units = {
+	fleet = {
+		name = "DEN Fleet"
+		naval_base = 6287
+		task_force = {
+			name = "DEN Fleet"
+			location = 6287
+			ship = {
+				name = "DEN Light Cruiser 1"
+				definition = light_cruiser
+				equipment = {
+					ship_hull_light_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+			ship = {
+				name = "DEN Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+			ship = {
+				name = "DEN Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+			ship = {
+				name = "DEN Destroyer 3"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+			ship = {
+				name = "DEN Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+			ship = {
+				name = "DEN Submarine 2"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = DEN
+					}
+				}
+			}
+		}
+	}
+}

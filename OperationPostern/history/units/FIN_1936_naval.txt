@@ -1,0 +1,41 @@
+# Operation Postern (S13) starting fleet for FIN.
+units = {
+	fleet = {
+		name = "FIN Fleet"
+		naval_base = 11105
+		task_force = {
+			name = "FIN Fleet"
+			location = 11105
+			ship = {
+				name = "FIN Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = FIN
+					}
+				}
+			}
+			ship = {
+				name = "FIN Destroyer 2"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = FIN
+					}
+				}
+			}
+			ship = {
+				name = "FIN Submarine 1"
+				definition = submarine
+				equipment = {
+					ship_hull_submarine_1 = {
+						amount = 1
+						owner = FIN
+					}
+				}
+			}
+		}
+	}
+}

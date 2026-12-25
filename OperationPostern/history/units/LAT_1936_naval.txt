@@ -1,0 +1,21 @@
+# Operation Postern (S13) starting fleet for LAT.
+units = {
+	fleet = {
+		name = "LAT Fleet"
+		naval_base = 9340
+		task_force = {
+			name = "LAT Fleet"
+			location = 9340
+			ship = {
+				name = "LAT Destroyer 1"
+				definition = destroyer
+				equipment = {
+					ship_hull_destroyer_1 = {
+						amount = 1
+						owner = LAT
+					}
+				}
+			}
+		}
+	}
+}

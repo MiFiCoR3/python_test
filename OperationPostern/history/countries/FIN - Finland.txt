@@ -1,0 +1,53 @@
+# Operation Postern (S3) starting history for FIN.
+# Characters are recruited before set_politics (engine requirement).
+capital = 111
+oob = "FIN_1936"
+
+recruit_character = FIN_pehr_evind_svinhufvud
+recruit_character = FIN_kyosti_kallio
+recruit_character = FIN_onni_kokko
+recruit_character = FIN_aino_koskinen
+recruit_character = FIN_miina_sillanpaa_jr
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.6.21"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 60
+	communism = 12
+	fascism = 8
+	neutrality = 20
+}
+add_ideas = {
+	volunteer_only
+	civilian_economy
+	export_focus
+	OP_FIN_autonomous_duchy
+	OP_FIN_karelia_question
+	OP_FIN_aland_neutrality
+	OP_FIN_agrarian_centre
+}
+set_research_slots = 2
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	gw_artillery = 1
+	basic_train = 1
+	early_fighter = 1
+}
+set_stability = 0.50
+set_war_support = 0.40
+
+# --- Operation Postern S13: air/naval OOB ---
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+	set_air_oob = "FIN_1936_air_bba"
+}
+if = {
+	limit = { NOT = { has_dlc = "By Blood Alone" } }
+	set_air_oob = "FIN_1936_air_legacy"
+}
+set_naval_oob = "FIN_1936_naval"
